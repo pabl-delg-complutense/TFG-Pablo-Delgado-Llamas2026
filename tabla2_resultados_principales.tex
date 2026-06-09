@@ -1,0 +1,29 @@
+\begin{table}[htbp]\centering
+\def\sym#1{\ifmmode^{#1}\else\(^{#1}\)\fi}
+\caption{Influencias fiscales en la inflacion de la Eurozona (2007-2018)}
+\begin{tabular}{l*{4}{c}}
+\hline\hline
+            &\multicolumn{1}{c}{(1) EF Pais}&\multicolumn{1}{c}{(2) Two-way FE}&\multicolumn{1}{c}{(3) PIIGS}&\multicolumn{1}{c}{(4) IPC Subyacente}\\
+\hline
+Déficit compuesto&     -0.0722         &     -0.0312         &      0.0949         &     -0.0400         \\
+            &    (0.0475)         &    (0.0404)         &    (0.0589)         &    (0.0376)         \\
+PIIGS       &                     &                     &      0.0000         &                     \\
+            &                     &                     &         (.)         &                     \\
+Déficit compuesto × PIIGS&                     &                     &     -0.1707\sym{**} &                     \\
+            &                     &                     &    (0.0519)         &                     \\
+\hline
+EF Pais     &          Sí         &          Sí         &          Sí         &          Sí         \\
+EF Anio     &          No         &          Sí         &          Sí         &          Sí         \\
+Observaciones&         168         &         168         &         168         &         168         \\
+R2 within   &                     &      0.0041         &      0.0358         &      0.0068         \\
+\hline\hline
+\multicolumn{5}{l}{\footnotesize Standard errors in parentheses}\\
+\multicolumn{5}{l}{\footnotesize Errores estandar clusterizados a nivel de pais entre parentesis (14 clusters).}\\
+\multicolumn{5}{l}{\footnotesize Sin asteriscos de significatividad: con 14 clusters los p-valores asintoticos}\\
+\multicolumn{5}{l}{\footnotesize sobre-rechazan; la inferencia valida es el wild cluster bootstrap (ver}\\
+\multicolumn{5}{l}{\footnotesize robustness\_checks.do y resultados\_corregidos.txt).}\\
+\multicolumn{5}{l}{\footnotesize Variable dependiente: inflacion IPC (salvo modelo 4, IPC subyacente).}\\
+\multicolumn{5}{l}{\footnotesize Deficit compuesto = (DeltaGasto - DeltaIngresos) / (D/PIB2007 x Duracion2007).}\\
+\multicolumn{5}{l}{\footnotesize \sym{*} \(p<0.05\), \sym{**} \(p<0.01\), \sym{***} \(p<0.001\)}\\
+\end{tabular}
+\end{table}

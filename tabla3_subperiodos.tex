@@ -1,0 +1,25 @@
+\begin{table}[htbp]\centering
+\def\sym#1{\ifmmode^{#1}\else\(^{#1}\)\fi}
+\caption{Robustez: sub-periodo, muestra restringida y sin atipicos}
+\begin{tabular}{l*{3}{c}}
+\hline\hline
+            &\multicolumn{1}{c}{(5) Crisis 2008-2011}&\multicolumn{1}{c}{(6) Solo nucleo (no-PIIGS)}&\multicolumn{1}{c}{(7) Sin atipicos}\\
+\hline
+Déficit compuesto&     -0.0483         &      0.0934         &      0.0301         \\
+            &    (0.0237)         &    (0.0541)         &    (0.0562)         \\
+\hline
+EF Pais     &          Si         &          Si         &          Si         \\
+EF Anio     &          Si         &          Si         &          Si         \\
+Observaciones&          56         &         108         &         165         \\
+R2 within   &      0.0223         &      0.0232         &      0.0018         \\
+\hline\hline
+\multicolumn{4}{l}{\footnotesize Standard errors in parentheses}\\
+\multicolumn{4}{l}{\footnotesize Errores estandar clusterizados a nivel de pais entre parentesis (14 clusters).}\\
+\multicolumn{4}{l}{\footnotesize Sin asteriscos: la significatividad se evalua por wild cluster bootstrap}\\
+\multicolumn{4}{l}{\footnotesize (ver robustness\_checks.do y resultados\_corregidos.txt).}\\
+\multicolumn{4}{l}{\footnotesize Variable dependiente: inflacion IPC.}\\
+\multicolumn{4}{l}{\footnotesize Modelo 6: solo nucleo (no-PIIGS). Modelo 7 excluye Irlanda 2010-2011 y Grecia 2014}\\
+\multicolumn{4}{l}{\footnotesize (cambios >10 ppt en gasto por recapitalizaciones/revisiones no discrecionales).}\\
+\multicolumn{4}{l}{\footnotesize \sym{*} \(p<0.05\), \sym{**} \(p<0.01\), \sym{***} \(p<0.001\)}\\
+\end{tabular}
+\end{table}
